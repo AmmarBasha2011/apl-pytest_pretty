@@ -1,20 +1,20 @@
 {
-  "name": "pytest_pretty",
-  "package": "pytest-pretty",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_pretty — مكتبة pytest_pretty للغة APL للغة APL",
-  "description": "مكتبة pytest_pretty للغة APL. كلمات عربية للغة APL تلف حزمة pytest_pretty.",
-  "entry": "pytest_pretty_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-pretty"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_pretty"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_pretty"
+ "name": "pytest_pretty",
+ "package": "pytest-pretty",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_pretty للغة APL",
+ "description": "مكتبة pytest_pretty للغة APL. كلمات عربية للغة APL تلف حزمة pytest_pretty.",
+ "entry": "pytest_pretty_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-pretty"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_pretty"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_pretty"
 }
